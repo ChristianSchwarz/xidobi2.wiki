@@ -12,3 +12,9 @@ After the port is closed via `CloseHandle`, we also have to wait for the termina
 In order to await the termination of all pending I/O operations, we just try to open the serial port again and again, until the port is not busy anymore and the port can be successfully opened.
 
 
+#Resources
+* [Article about serial communication (on MSDN)](http://msdn.microsoft.com/en-us/library/ff802693.aspx)
+* [Serial Communication in Windows](http://www.codeproject.com/Articles/2682/Serial-Communication-in-Windows)
+* [System Error Codes (Windows)](http://msdn.microsoft.com/en-us/library/windows/desktop/ms681381(v=vs.85).aspx)
+* [How to get alist of available serial ports](http://stackoverflow.com/questions/1388871/how-do-i-get-a-list-of-available-serial-ports-in-win32)
+* [How to enumerate hardware devices by using SetupDi calls](http://support.microsoft.com/kb/259695)
