@@ -16,6 +16,6 @@ Java Simple Serial Communication (jSSC)
  * https://github.com/scream3r/java-simple-serial-connector
 
 rxtx
- * rxtx.qbang.org
+ * http://rxtx.qbang.org
  * https://github.com/rxtx/rxtx
 
