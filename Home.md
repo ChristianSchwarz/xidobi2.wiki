@@ -10,7 +10,7 @@
 * [How to get alist of available serial ports](http://stackoverflow.com/questions/1388871/how-do-i-get-a-list-of-available-serial-ports-in-win32)
 * [How to enumerate hardware devices by using SetupDi calls](http://support.microsoft.com/kb/259695)
 
-# Overcome driver issues
+### Overcome driver issues
 If you close the serial port under Windows, you have to do some extra work, to avoid starvations, deadlocks or memory access errors that can occur in some cheap serial port drivers.
 
 With the following steps we can bypass these ugly driver bugs:
