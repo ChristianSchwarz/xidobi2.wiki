@@ -19,3 +19,17 @@ rxtx
  * http://rxtx.qbang.org
  * https://github.com/rxtx/rxtx
 
+Pure Java Comm (based on JNA)
+ * http://www.sparetimelabs.com/purejavacomm/purejavacomm.php
+ * https://github.com/nyholku/purejavacomm
+
+j232 (Linux Only based on [libj232](https://github.com/jtkb/libj232))
+ * https://github.com/jtkb/j232
+
+jSerialComm
+ * http://fazecast.github.io/jSerialComm/
+ * https://github.com/Fazecast/jSerialComm
+
+serialio (commercial serial API)
+* https://serialio.com/products/applications/custom-prior-software-versions/java-serial-port
+
