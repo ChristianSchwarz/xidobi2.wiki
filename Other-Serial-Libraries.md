@@ -19,6 +19,9 @@ rxtx
  * http://rxtx.qbang.org
  * https://github.com/rxtx/rxtx
 
+NeuronRobotics java serail (nrjavaserial)
+ * https://github.com/NeuronRobotics/nrjavaserial
+
 Pure Java Comm (based on JNA)
  * http://www.sparetimelabs.com/purejavacomm/purejavacomm.php
  * https://github.com/nyholku/purejavacomm
@@ -30,6 +33,6 @@ jSerialComm
  * http://fazecast.github.io/jSerialComm/
  * https://github.com/Fazecast/jSerialComm
 
-serialio (commercial serial API)
+Java Serail Port (serial.io)
 * https://serialio.com/products/applications/custom-prior-software-versions/java-serial-port
 
