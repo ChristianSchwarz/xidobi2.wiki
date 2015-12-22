@@ -33,6 +33,9 @@ jSerialComm
  * http://fazecast.github.io/jSerialComm/
  * https://github.com/Fazecast/jSerialComm
 
+jvser (serial over telnet/RFC 2217)
+ * https://github.com/archiecobbs/jvser
+
 Java Serail Port (serial.io)
 * https://serialio.com/products/applications/custom-prior-software-versions/java-serial-port
 
