@@ -8,7 +8,7 @@ https://blogs.oracle.com/jtc/entry/java_serial_communications_revisited
 * [Java Simple Serial Communication (jSSC)](https://code.google.com/p/java-simple-serial-connector/)
  / [github] (https://github.com/scream3r/java-simple-serial-connector)
 * [RxTx](http://rxtx.qbang.org) / [github](https://github.com/rxtx/rxtx)
-* [NeuronRobotics java serail (nrjavaserial)](https://github.com/NeuronRobotics/nrjavaserial)
+* NRJavaSerial, RxTx fork / [github](https://github.com/NeuronRobotics/nrjavaserial)
 * [Pure Java Comm (based on JNA)](http://www.sparetimelabs.com/purejavacomm/purejavacomm.php)
  / [github](https://github.com/nyholku/purejavacomm)
 * [j232](https://github.com/jtkb/j232) based on [libj232](https://github.com/jtkb/libj232))
