@@ -11,7 +11,7 @@ https://blogs.oracle.com/jtc/entry/java_serial_communications_revisited
 * [NeuronRobotics java serail (nrjavaserial)](https://github.com/NeuronRobotics/nrjavaserial)
 * [Pure Java Comm (based on JNA)](http://www.sparetimelabs.com/purejavacomm/purejavacomm.php)
  / [github](https://github.com/nyholku/purejavacomm)
-* [j232 (Linux Only)](https://github.com/jtkb/j232) based on [libj232](https://github.com/jtkb/libj232))
+* [j232](https://github.com/jtkb/j232) based on [libj232](https://github.com/jtkb/libj232))
 * [jSerialComm](http://fazecast.github.io/jSerialComm/) / [github](https://github.com/Fazecast/jSerialComm)
 * jvser (serial over telnet/RFC 2217) / [github](https://github.com/archiecobbs/jvser)
 * [Java Serail Port (serial.io)](https://serialio.com/products/applications/custom-prior-software-versions/java-serial-port)
