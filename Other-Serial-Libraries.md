@@ -2,15 +2,12 @@ https://blogs.oracle.com/jtc/entry/java_serial_communications_revisited
 
 * [OpenJDK (UARTModem)](http://openjdk.java.net/projects/dio/)
 * [Java Communications API (javax.comm)](http://www.oracle.com/technetwork/java/index-jsp-141752.html)
- [download comm 2.0 JAR] (http://www.java2s.com/Code/Jar/c/Downloadcomm20jar.htm)
+ -> [download comm 2.0 JAR] (http://www.java2s.com/Code/Jar/c/Downloadcomm20jar.htm)
 * [Serial Communication Manager (scm)](http://www.embeddedunveiled.com/scm-wiki)
- [github](https://github.com/RishiGupta12/serial-communication-manager)
+ -> [github](https://github.com/RishiGupta12/serial-communication-manager)
 * [Java Simple Serial Communication (jSSC)](https://code.google.com/p/java-simple-serial-connector/)
- [github] (https://github.com/scream3r/java-simple-serial-connector)
-
-rxtx
- * http://rxtx.qbang.org
- * https://github.com/rxtx/rxtx
+ -> [github] (https://github.com/scream3r/java-simple-serial-connector)
+* [rxtx](http://rxtx.qbang.org), [github](https://github.com/rxtx/rxtx)
 
 NeuronRobotics java serail (nrjavaserial)
  * https://github.com/NeuronRobotics/nrjavaserial
